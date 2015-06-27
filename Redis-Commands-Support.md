@@ -23,54 +23,54 @@ We list all redis commands and mark supported one below.
 
 ## Connection
 
-- [ ] [AUTH password](http://redis.io/commands/auth)
-- [ ] [ECHO message](http://redis.io/commands/echo)
-- [ ] [PING](http://redis.io/commands/ping)
+- [x] [AUTH password](http://redis.io/commands/auth)
+- [x] [ECHO message](http://redis.io/commands/echo)
+- [x] [PING](http://redis.io/commands/ping)
 - [ ] [QUIT](http://redis.io/commands/quit)
-- [ ] [SELECT index](http://redis.io/commands/select)
+- [x] [SELECT index](http://redis.io/commands/select)
 
 ## Generic
 
-- [ ] [DEL key [key ...]](http://redis.io/commands/del)
+- [x] [DEL key [key ...]](http://redis.io/commands/del)
 - [ ] [DUMP key](http://redis.io/commands/dump)
-- [ ] [EXISTS key](http://redis.io/commands/exists)
-- [ ] [EXPIRE key seconds](http://redis.io/commands/expire)
-- [ ] [EXPIREAT key timestamp](http://redis.io/commands/expireat)
+- [x] [EXISTS key](http://redis.io/commands/exists)
+- [x] [EXPIRE key seconds](http://redis.io/commands/expire)
+- [x] [EXPIREAT key timestamp](http://redis.io/commands/expireat)
 - [ ] [KEYS pattern](http://redis.io/commands/keys)
 - [ ] [MIGRATE host port key destination-db timeout [COPY] [REPLACE]](http://redis.io/commands/migrate)
 - [ ] [MOVE key db](http://redis.io/commands/move)
 - [ ] [OBJECT subcommand [arguments [arguments ...]]](http://redis.io/commands/object)
-- [ ] [PERSIST key](http://redis.io/commands/persist)
-- [ ] [PEXPIRE key milliseconds](http://redis.io/commands/pexpire)
-- [ ] [PEXPIREAT key milliseconds-timestamp](http://redis.io/commands/pexpireat)
-- [ ] [PTTL key](http://redis.io/commands/pttl)
+- [x] [PERSIST key](http://redis.io/commands/persist)
+- [x] [PEXPIRE key milliseconds](http://redis.io/commands/pexpire)
+- [x] [PEXPIREAT key milliseconds-timestamp](http://redis.io/commands/pexpireat)
+- [x] [PTTL key](http://redis.io/commands/pttl)
 - [ ] [RANDOMKEY](http://redis.io/commands/randomkey)
 - [ ] [RENAME key newkey](http://redis.io/commands/rename)
 - [ ] [RENAMENX key newkey](http://redis.io/commands/renamenx)
 - [ ] [RESTORE key ttl serialized-value [REPLACE]](http://redis.io/commands/restore)
 - [ ] [SCAN cursor [MATCH pattern] [COUNT count]](http://redis.io/commands/scan)
 - [ ] [SORT key [BY pattern] [LIMIT offset count] [GET pattern [GET pattern ...]] [ASC|DESC] [ALPHA] [STORE destination]](http://redis.io/commands/sort)
-- [ ] [TTL key](http://redis.io/commands/ttl)
-- [ ] [TYPE key](http://redis.io/commands/type)
+- [x] [TTL key](http://redis.io/commands/ttl)
+- [x] [TYPE key](http://redis.io/commands/type)
 - [ ] [WAIT numslaves timeout](http://redis.io/commands/wait)
 
 ## Hash
 
-- [ ] [HDEL key field [field ...]](http://redis.io/commands/hdel)
-- [ ] [HEXISTS key field](http://redis.io/commands/hexists)
-- [ ] [HGET key field](http://redis.io/commands/hget)
-- [ ] [HGETALL key](http://redis.io/commands/hgetall)
-- [ ] [HINCRBY key field increment](http://redis.io/commands/hincrby)
-- [ ] [HINCRBYFLOAT key field increment](http://redis.io/commands/hincrbyfloat)
-- [ ] [HKEYS key](http://redis.io/commands/hkeys)
-- [ ] [HLEN key](http://redis.io/commands/hlen)
-- [ ] [HMGET key field [field ...]](http://redis.io/commands/hmget)
-- [ ] [HMSET key field value [field value ...]](http://redis.io/commands/hmset)
+- [x] [HDEL key field [field ...]](http://redis.io/commands/hdel)
+- [x] [HEXISTS key field](http://redis.io/commands/hexists)
+- [x] [HGET key field](http://redis.io/commands/hget)
+- [x] [HGETALL key](http://redis.io/commands/hgetall)
+- [x] [HINCRBY key field increment](http://redis.io/commands/hincrby)
+- [x] [HINCRBYFLOAT key field increment](http://redis.io/commands/hincrbyfloat)
+- [x] [HKEYS key](http://redis.io/commands/hkeys)
+- [x] [HLEN key](http://redis.io/commands/hlen)
+- [x] [HMGET key field [field ...]](http://redis.io/commands/hmget)
+- [x] [HMSET key field value [field value ...]](http://redis.io/commands/hmset)
 - [ ] [HSCAN key cursor [MATCH pattern] [COUNT count]](http://redis.io/commands/hscan)
-- [ ] [HSET key field value](http://redis.io/commands/hset)
-- [ ] [HSETNX key field value](http://redis.io/commands/hsetnx)
+- [x] [HSET key field value](http://redis.io/commands/hset)
+- [x] [HSETNX key field value](http://redis.io/commands/hsetnx)
 - [ ] [HSTRLEN key field](http://redis.io/commands/hstrlen)
-- [ ] [HVALS key](http://redis.io/commands/hvals)
+- [x] [HVALS key](http://redis.io/commands/hvals)
 
 ## Hyperloglog
 
@@ -228,18 +228,18 @@ We list all redis commands and mark supported one below.
 ormation and statistics about the server
 - [ ] [LASTSAVE](http://redis.io/commands/lastsave) Get the UNIX time stamp of the last successful save to disk
 - [ ] [MONITOR](http://redis.io/commands/monitor) Listen for all requests received by the server in real time
-- [ ] [ROLE](http://redis.io/commands/role) Return the role of the instance in the context of replication
-- [ ] [SAVE](http://redis.io/commands/save) Synchronously save the dataset to disk
-- [ ] [SHUTDOWN [NOSAVE] [SAVE]](http://redis.io/commands/shutdown) Synchronously save the dataset to disk and then shut down the server
-- [ ] [SLAVEOF host port](http://redis.io/commands/slaveof) Make the server a slave of another instance, or promote it as master
+- [x] [ROLE](http://redis.io/commands/role) Return the role of the instance in the context of replication
+- [x] [SAVE](http://redis.io/commands/save) Synchronously save the dataset to disk
+- [x] [SHUTDOWN [NOSAVE] [SAVE]](http://redis.io/commands/shutdown) Synchronously save the dataset to disk and then shut down the server
+- [x] [SLAVEOF host port](http://redis.io/commands/slaveof) Make the server a slave of another instance, or promote it as master
 - [ ] [SLOWLOG subcommand [argument]](http://redis.io/commands/slowlog) Manages the Redis slow queries log
-- [ ] [SYNC](http://redis.io/commands/sync) Internal command used for replication
+- [x] [SYNC](http://redis.io/commands/sync) Internal command used for replication
 - [ ] [TIME](http://redis.io/commands/time) Return the current server time
 
 ## Set
 
-- [ ] [SADD key member [member ...]](http://redis.io/commands/sadd) Add one or more members to a set
-- [ ] [SCARD key](http://redis.io/commands/scard) Get the number of members in a set
+- [x] [SADD key member [member ...]](http://redis.io/commands/sadd) Add one or more members to a set
+- [x] [SCARD key](http://redis.io/commands/scard) Get the number of members in a set
 - [ ] [SDIFF key [key ...]](http://redis.io/commands/sdiff) Subtract multiple sets
 - [ ] [SDIFFSTORE destination key [key ...]](http://redis.io/commands/sdiffstore) Subtract multiple sets and store the resulting set in a key
 - [ ] [SINTER key [key ...]](http://redis.io/commands/sinter) Intersect multiple sets
@@ -256,26 +256,26 @@ ormation and statistics about the server
 
 ## Sorted_set
 
-- [ ] [ZADD key [NX|XX] [CH] [INCR] score member [score member ...]](http://redis.io/commands/zadd) Add one or more members to a sorted set, or update its score if it already exists
-- [ ] [ZCARD key](http://redis.io/commands/zcard) Get the number of members in a sorted set
-- [ ] [ZCOUNT key min max](http://redis.io/commands/zcount) Count the members in a sorted set with scores within the given values
-- [ ] [ZINCRBY key increment member](http://redis.io/commands/zincrby) Increment the score of a member in a sorted set
+- [x] [ZADD key [NX|XX] [CH] [INCR] score member [score member ...]](http://redis.io/commands/zadd) Add one or more members to a sorted set, or update its score if it already exists
+- [x] [ZCARD key](http://redis.io/commands/zcard) Get the number of members in a sorted set
+- [x] [ZCOUNT key min max](http://redis.io/commands/zcount) Count the members in a sorted set with scores within the given values
+- [x] [ZINCRBY key increment member](http://redis.io/commands/zincrby) Increment the score of a member in a sorted set
 - [ ] [ZINTERSTORE destination numkeys key [key ...] [WEIGHTS weight [weight ...]] [AGGREGATE SUM|MIN|MAX]](http://redis.io/commands/zinterstore) Intersect multiple sorted sets and store the resulting sorted set in a new key
-- [ ] [ZLEXCOUNT key min max](http://redis.io/commands/zlexcount) Count the number of members in a sorted set between a given lexicographical range
-- [ ] [ZRANGE key start stop [WITHSCORES]](http://redis.io/commands/zrange) Return a range of members in a sorted set, by index
-- [ ] [ZRANGEBYLEX key min max [LIMIT offset count]](http://redis.io/commands/zrangebylex) Return a range of members in a sorted set, by lexicographical range
-- [ ] [ZRANGEBYSCORE key min max [WITHSCORES] [LIMIT offset count]](http://redis.io/commands/zrangebyscore) Return a range of members in a sorted set, by score
-- [ ] [ZRANK key member](http://redis.io/commands/zrank) Determine the index of a member in a sorted set
-- [ ] [ZREM key member [member ...]](http://redis.io/commands/zrem) Remove one or more members from a sorted set
-- [ ] [ZREMRANGEBYLEX key min max](http://redis.io/commands/zremrangebylex) Remove all members in a sorted set between the given lexicographical range
-- [ ] [ZREMRANGEBYRANK key start stop](http://redis.io/commands/zremrangebyrank) Remove all members in a sorted set within the given indexes
-- [ ] [ZREMRANGEBYSCORE key min max](http://redis.io/commands/zremrangebyscore) Remove all members in a sorted set within the given scores
-- [ ] [ZREVRANGE key start stop [WITHSCORES]](http://redis.io/commands/zrevrange) Return a range of members in a sorted set, by index, with scores ordered from high to low
-- [ ] [ZREVRANGEBYLEX key max min [LIMIT offset count]](http://redis.io/commands/zrevrangebylex) Return a range of members in a sorted set, by lexicographical range, ordered from higher to lower strings.
-- [ ] [ZREVRANGEBYSCORE key max min [WITHSCORES] [LIMIT offset count]](http://redis.io/commands/zrevrangebyscore) Return a range of members in a sorted set, by score, with scores ordered from high to low
-- [ ] [ZREVRANK key member](http://redis.io/commands/zrevrank) Determine the index of a member in a sorted set, with scores ordered from high to low
+- [x] [ZLEXCOUNT key min max](http://redis.io/commands/zlexcount) Count the number of members in a sorted set between a given lexicographical range
+- [x] [ZRANGE key start stop [WITHSCORES]](http://redis.io/commands/zrange) Return a range of members in a sorted set, by index
+- [x] [ZRANGEBYLEX key min max [LIMIT offset count]](http://redis.io/commands/zrangebylex) Return a range of members in a sorted set, by lexicographical range
+- [x] [ZRANGEBYSCORE key min max [WITHSCORES] [LIMIT offset count]](http://redis.io/commands/zrangebyscore) Return a range of members in a sorted set, by score
+- [x] [ZRANK key member](http://redis.io/commands/zrank) Determine the index of a member in a sorted set
+- [x] [ZREM key member [member ...]](http://redis.io/commands/zrem) Remove one or more members from a sorted set
+- [x] [ZREMRANGEBYLEX key min max](http://redis.io/commands/zremrangebylex) Remove all members in a sorted set between the given lexicographical range
+- [x] [ZREMRANGEBYRANK key start stop](http://redis.io/commands/zremrangebyrank) Remove all members in a sorted set within the given indexes
+- [x] [ZREMRANGEBYSCORE key min max](http://redis.io/commands/zremrangebyscore) Remove all members in a sorted set within the given scores
+- [x] [ZREVRANGE key start stop [WITHSCORES]](http://redis.io/commands/zrevrange) Return a range of members in a sorted set, by index, with scores ordered from high to low
+- [x] [ZREVRANGEBYLEX key max min [LIMIT offset count]](http://redis.io/commands/zrevrangebylex) Return a range of members in a sorted set, by lexicographical range, ordered from higher to lower strings.
+- [x] [ZREVRANGEBYSCORE key max min [WITHSCORES] [LIMIT offset count]](http://redis.io/commands/zrevrangebyscore) Return a range of members in a sorted set, by score, with scores ordered from high to low
+- [x] [ZREVRANK key member](http://redis.io/commands/zrevrank) Determine the index of a member in a sorted set, with scores ordered from high to low
 - [ ] [ZSCAN key cursor [MATCH pattern] [COUNT count]](http://redis.io/commands/zscan) Incrementally iterate sorted sets elements and associated scores
-- [ ] [ZSCORE key member](http://redis.io/commands/zscore) Get the score associated with the given member in a sorted set
+- [x] [ZSCORE key member](http://redis.io/commands/zscore) Get the score associated with the given member in a sorted set
 - [ ] [ZUNIONSTORE destination numkeys key [key ...] [WEIGHTS weight [weight ...]] [AGGREGATE SUM|MIN|MAX]](http://redis.io/commands/zunionstore) Add multiple sorted sets and store the resulting sorted set in a new key
 
 ## String
