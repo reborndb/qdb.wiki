@@ -6,7 +6,7 @@
 - [ ] [QUIT](http://redis.io/commands/quit)
 - [x] [SELECT index](http://redis.io/commands/select)
 
-## Generic
+## Keys
 
 - [x] [DEL key [key ...]](http://redis.io/commands/del)
 - [x] [DUMP key](http://redis.io/commands/dump)
@@ -31,7 +31,7 @@
 - [x] [TYPE key](http://redis.io/commands/type)
 - [ ] [WAIT numslaves timeout](http://redis.io/commands/wait)
 
-## Hash
+## Hashes
 
 - [x] [HDEL key field [field ...]](http://redis.io/commands/hdel)
 - [x] [HEXISTS key field](http://redis.io/commands/hexists)
@@ -49,7 +49,7 @@
 - [ ] [HSTRLEN key field](http://redis.io/commands/hstrlen)
 - [x] [HVALS key](http://redis.io/commands/hvals)
 
-## List
+## Lists
 
 - [ ] [BLPOP key [key ...] timeout](http://redis.io/commands/blpop)
 - [ ] [BRPOP key [key ...] timeout](http://redis.io/commands/brpop)
@@ -69,7 +69,7 @@
 - [ ] [RPUSH key value [value ...]](http://redis.io/commands/rpush)
 - [ ] [RPUSHX key value](http://redis.io/commands/rpushx)
 
-## Set
+## Sets
 
 - [x] [SADD key member [member ...]](http://redis.io/commands/sadd)
 - [x] [SCARD key](http://redis.io/commands/scard)
@@ -87,7 +87,7 @@
 - [ ] [SUNION key [key ...]](http://redis.io/commands/sunion)
 - [ ] [SUNIONSTORE destination key [key ...]](http://redis.io/commands/sunionstore)
 
-## Sorted Set
+## Sorted Sets
 
 - [x] [ZADD key [NX|XX] [CH] [INCR] score member [score member ...]](http://redis.io/commands/zadd)
 - [x] [ZCARD key](http://redis.io/commands/zcard)
@@ -111,7 +111,7 @@
 - [x] [ZSCORE key member](http://redis.io/commands/zscore)
 - [ ] [ZUNIONSTORE destination numkeys key [key ...] [WEIGHTS weight [weight ...]] [AGGREGATE SUM|MIN|MAX]](http://redis.io/commands/zunionstore)
 
-## String
+## Strings
 
 - [x] [APPEND key value](http://redis.io/commands/append)
 - [x] [BITCOUNT key [start end]](http://redis.io/commands/bitcount)
@@ -192,7 +192,7 @@
 - [ ] [CLUSTER SLOTS](http://redis.io/commands/cluster-slots)
 
 
-## Hyperloglog
+## HyperLogLog
 
 - [ ] [PFADD key element [element ...]](http://redis.io/commands/pfadd)
 - [ ] [PFCOUNT key [key ...]](http://redis.io/commands/pfcount)
